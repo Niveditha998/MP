@@ -2,7 +2,7 @@ name: Github action pipeline
 on:
   push:
     branches: 
-      - main
+      - remotes/origin/feature/p2/cloudflare
 
 jobs:
   build:
